@@ -129,9 +129,9 @@ set(CPP_FLAGS                       "${FLAGS} -fno-rtti -fno-exceptions -fno-thr
 set(CMAKE_C_FLAGS                   ${FLAGS})
 set(CMAKE_CXX_FLAGS                 ${CPP_FLAGS})
 
-set(CMAKE_C_COMPILER                ${TOOLCHAIN_PREFIX}gcc)
-set(CMAKE_ASM_COMPILER              ${CMAKE_C_COMPILER})
-set(CMAKE_CXX_COMPILER              ${TOOLCHAIN_PREFIX}g++)
+set(CMAKE_C_COMPILER                ${TOOLCHAIN_PREFIX}gcc CACHE FILEPATH "C compiler" FORCE)
+set(CMAKE_ASM_COMPILER              ${CMAKE_C_COMPILER} CACHE FILEPATH "ASM compiler" FORCE)
+set(CMAKE_CXX_COMPILER              ${TOOLCHAIN_PREFIX}g++ CACHE FILEPATH "C++ compiler" FORCE)
 set(CMAKE_OBJCOPY                   ${TOOLCHAIN_PREFIX}objcopy)
 set(CMAKE_SIZE                      ${TOOLCHAIN_PREFIX}size)
 

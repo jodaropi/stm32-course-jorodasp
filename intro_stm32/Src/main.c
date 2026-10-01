@@ -13,13 +13,34 @@
  * in the root directory of this software component.
  * If no LICENSE file comes with this software, it is provided AS-IS.
  *
- ******************************************************************************
+ *****************************************************************************
  */
 
 #include <stdint.h>
+#include "stm32f4xx.h"
+
 
 int main(void)
-{
-    /* Loop forever */
-	for(;;);
+   
+
+{   
+  
+  RCC  ->AHB1ENR |= (0b1 << 0);
+  GPIOA -> MODER &= ~(0b11 <<5*2);
+  GPIOA -> MODER |= (0b01 << 5*2);  GPIOA -> OTYPER &= ~(0b1<<5);
+  GPIOA -> OSPEEDR &= ~(0b11<<5*2);
+  GPIOA -> PUPDR &= ~(0b11<<5*2);
+  GPIOA -> ODR |= (0b1<<5);
+
+
+  while(1){
+
+  }
+
 }
+
+
+
+
+
+

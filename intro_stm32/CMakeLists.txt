@@ -34,7 +34,9 @@ target_sources(${PROJECT_NAME} PRIVATE
 )
 
 # Add include directories
-target_include_directories(${PROJECT_NAME} PRIVATE
+target_include_directories(${PROJECT_NAME} PRIVATE 
+"/home/jonatan/STM32Cube/Repository/stm32cube_fw_f4_v1280/STM32Cube_FW_F4_V1.28.0/Drivers/CMSIS/Include"
+"/home/jonatan/STM32Cube/Repository/stm32cube_fw_f4_v1280/STM32Cube_FW_F4_V1.28.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include"
   # User defined include directories
 )
 
@@ -45,6 +47,7 @@ target_compile_options(${PROJECT_NAME} PRIVATE
 
 # Add additional defined symbols
 target_compile_definitions(${PROJECT_NAME} PRIVATE
+STM32F411xE
   # Add additional defined symbols here
 )
 
