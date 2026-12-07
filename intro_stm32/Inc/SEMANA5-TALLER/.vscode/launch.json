@@ -1,0 +1,124 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32Cube: Launch ST-Link GDB Server",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${command:st-stm32-ide-debug-launch.get-projects-binary-from-context1}"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "${userHome}/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver"
+        },
+        {
+            "name": "ST",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        },
+        {
+            "name": "ST",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        },
+        {
+            "name": "ST",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        },
+        {
+            "name": "st",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        },
+        {
+            "name": "ST",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        },
+        {
+            "name": "st",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/SEMANA5-TALLER.elf"
+                }
+            ],
+            "serverExe": "ST-LINK_gdbserver",
+            "serverCwd": "/home/jonatan/.local/share/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+            "postDebugTask": "kill-stlink-gdbserver",
+            "verbose": false
+        }
+    ]
+}
